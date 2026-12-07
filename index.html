@@ -33,7 +33,7 @@ a{color:inherit}
 .waves{position:absolute;bottom:0;left:-20%;width:140%;height:62%;opacity:.9;animation:drift 20s ease-in-out infinite alternate}
 @keyframes drift{to{transform:translateX(7%)}}
 .hero .wrap{position:relative;z-index:1}
-.hero h1{width:min(290px,72vw);margin:0 auto;padding:22px 20px;background:linear-gradient(160deg,#fff,#EFE8FA);border-radius:4px;outline:1px solid rgba(155,107,201,.85);outline-offset:12px;box-shadow:0 0 80px rgba(155,107,201,.4);animation:fade 1.6s ease both,bob 7s 1.8s ease-in-out infinite,glow 5s 1.8s ease-in-out infinite}.hero h1 img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.hero h1{width:min(290px,72vw);margin:0 auto;padding:22px 20px;background:linear-gradient(160deg,#fff,#EFE8FA);border-radius:4px;outline:1px solid rgba(155,107,201,.85);outline-offset:12px;box-shadow:0 0 80px rgba(155,107,201,.4);animation:fade 1.2s ease both}.hero h1 img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
 @keyframes fade{from{opacity:0;transform:translateY(16px)}}
 .lead{max-width:28ch;margin:10px auto 0;color:var(--mu);font-weight:300;font-size:21px}
 .btn{display:inline-block;margin-top:34px;padding:14px 40px;border:1px solid var(--p2);border-radius:999px;color:var(--tx);text-decoration:none;font-weight:500;transition:background .4s,box-shadow .4s,border-color .4s}
@@ -290,6 +290,44 @@ html,body{overflow-x:clip}
 .band span::after{margin-inline-start:60px;font-size:.38em}
 .band em{display:inline-block;margin:0 9px;padding:9px 24px;border:1px solid rgba(205,184,242,.26);border-radius:999px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));color:var(--tx);font-style:normal;font-size:18px;font-weight:500}
 .band em::before{content:"";display:inline-block;width:7px;height:7px;margin-inline-end:11px;border-radius:50%;background:var(--t);box-shadow:0 0 12px var(--t)}
+section{padding:96px 0 24px}
+h2{display:block;text-align:center;font-size:clamp(30px,5.5vw,46px);margin-bottom:40px;padding-bottom:18px}
+h2::after{inset-inline-start:calc(50% - 28px)}
+.js h2.rv::after{transform-origin:50% 50%}
+.kick{justify-content:center}
+.kick::after{content:"";width:34px;height:1px;background:var(--t)}
+.feats{grid-template-columns:repeat(4,1fr);gap:16px}
+.feat{padding:22px 16px;text-align:center;border-radius:20px}
+.feat svg{display:block;margin:0 auto 10px}
+.feat h3{font-size:19px}
+.feat p{font-size:15px}
+.steps{grid-template-columns:repeat(4,1fr);gap:24px}
+.step{text-align:center}
+.step::before{inset-inline-start:calc(50% - 28px)}
+#services .svc{align-items:center;text-align:center;border-radius:20px}
+.prices{margin-inline:auto}
+.price{text-align:center;border-radius:20px}
+.grid{justify-items:center}
+.grid .work:only-child{width:100%;max-width:760px}
+.work{border-radius:20px}
+.quote{margin-inline:auto;border-radius:20px}
+.faq{margin-inline:auto}
+.band{margin-top:0;padding:22px 0}
+.band span{font-size:clamp(34px,7vw,64px)}
+#quote{padding-bottom:70px}
+.contact{margin-top:0;padding:80px 0 100px}
+.js .rv.rv{opacity:0;transform:translateY(18px);clip-path:none;filter:none;transition:opacity .7s ease var(--dl,0s),transform .7s ease var(--dl,0s),border-color .4s,box-shadow .4s}
+.js .rv.rv.in{opacity:1;transform:none;clip-path:none}
+.js .rv.rv.done{transition:transform .35s,border-color .4s,box-shadow .4s,opacity .3s;transition-delay:0s}
+@media (min-width:701px){.dock a.act{width:auto;padding:0 16px 0 14px;gap:8px;display:flex;align-items:center}.dock a.act::before{content:attr(data-l);font-size:14px;font-weight:700;white-space:nowrap}.dock a.act::after{display:none}}
+@media (max-width:700px){.dock a.act::after{opacity:1;transform:translate(-50%,0)}}
+@media (max-width:900px){.feats,.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){#services .svc:nth-child(n){min-height:150px}}
+@media (max-width:700px){section{padding:64px 0 16px}h2{margin-bottom:28px}.feat p{display:none}.feat{padding:18px 10px}}
+@media (prefers-reduced-motion:reduce){.js .rv.rv{opacity:1;transform:none}}
+.hero{min-height:86vh;min-height:86svh;padding:56px 0 90px}
+.hero h1+.lead{margin-top:28px}
+.hero h1{width:min(190px,52vw);padding:15px 13px;border:2px solid transparent;border-radius:28px;outline:none;background:linear-gradient(165deg,#fff,#F1EAFB) padding-box,linear-gradient(135deg,#B58BE0,#0BA89F) border-box;box-shadow:0 22px 50px rgba(0,0,0,.5),0 0 80px rgba(155,107,201,.5)}
 .note{margin-top:22px;color:var(--mu);font-size:15px;font-weight:300}
 
 /* التواصل */
@@ -323,8 +361,6 @@ footer{background:var(--navy);color:var(--mu);text-align:center;padding:0 0 28px
 <body>
 <script>document.documentElement.classList.add('js')</script>
 <div class="glow" aria-hidden="true"></div>
-<div class="cur" aria-hidden="true"></div>
-<div class="curtain" id="curtain" aria-hidden="true"><i></i><i></i><b class="gl">حرير</b></div>
 <a class="totop" id="totop" href="#top" aria-label="العودة للأعلى"><svg class="ring" viewBox="0 0 46 46" aria-hidden="true"><circle id="rg" cx="23" cy="23" r="21" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
 <nav class="dock" id="nav" aria-label="التنقل"><a data-s href="#services" data-l="الخدمات" aria-label="الخدمات"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></a><a data-s href="#why" data-l="لماذا حرير" aria-label="لماذا حرير"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg></a><a data-s href="#work" data-l="أعمالنا" aria-label="أعمالنا"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg></a><a class="dwa" href="https://wa.me/9647714998193" target="_blank" rel="noopener" data-l="واتساب" aria-label="واتساب"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 9.5c.4 2.2 2.3 4.1 4.5 4.5l1.2-1.3-1.8-.9-.8.6a4 4 0 0 1-1.7-1.7l.6-.8-.9-1.8z"/></svg></a><a data-s href="#prices" data-l="الأسعار" aria-label="الأسعار"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg></a><a data-s href="#quote" data-l="اطلب عرض سعر" aria-label="اطلب عرض سعر"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5z"/><path d="M9 12h6M9 16h4"/></svg></a><a data-s href="#contact" data-l="تواصل" aria-label="تواصل"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a></nav>
 
@@ -341,8 +377,6 @@ footer{background:var(--navy);color:var(--mu);text-align:center;padding:0 0 28px
 </header>
 
 <main>
-  <section class="state-sec"><div class="wrap"><p class="state" id="state">نصمّم هويتك بأناقة، ونطبعها بإتقان، ونوصلها إلى نشاطك في كل أنحاء العراق.</p></div></section>
-
   <section id="services">
     <div class="wrap">
       <div class="kick rv">ما نقدّمه</div>
@@ -361,26 +395,11 @@ footer{background:var(--navy);color:var(--mu);text-align:center;padding:0 0 28px
 
   <section id="why">
     <div class="wrap">
-      <div class="kick rv">لماذا حرير</div>
-      <h2 class="gl rv">تفاصيل تصنع الفرق</h2>
       <div class="feats">
         <div class="feat rv"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg><h3>هوية متكاملة</h3><p>من اللوكو إلى المطبوعات بأسلوب واحد يعبّر عنك.</p></div>
         <div class="feat rv"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v7H7z"/></svg><h3>طباعة بإتقان</h3><p>اهتمام بالتفاصيل والألوان والتشطيب.</p></div>
         <div class="feat rv"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg><h3>تعديلات متوفرة</h3><p>نعدّل على المسودة بحسب ملاحظاتك قبل الاعتماد.</p></div>
         <div class="feat rv"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><h3>توصيل ودفع مرن</h3><p>توصيل داخل كربلاء وإلى جميع أنحاء العراق، والدفع عبر زين كاش أو ماستر كارد.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="kick rv">طريقة العمل</div>
-      <h2 class="gl rv">كيف نشتغل</h2>
-      <div class="steps">
-        <div class="step rv"><b>01</b><h3>أرسل فكرتك</h3><p>عبر واتساب أو نموذج عرض السعر، وصف لنا ما تحتاجه.</p></div>
-        <div class="step rv"><b>02</b><h3>نرسل السعر والمسودة</h3><p>نرد عليك بالسعر والموعد، ونرسل لك المسودة الأولى للتصميم.</p></div>
-        <div class="step rv"><b>03</b><h3>تعتمد التصميم</h3><p>تراجع المسودة وتكتب ملاحظاتك قبل الاعتماد النهائي.</p></div>
-        <div class="step rv"><b>04</b><h3>نسلّم شغلك</h3><p>نرسل لك الملفات الجاهزة، أو نطبع ونوصّل لك المطبوعات داخل كربلاء وإلى جميع أنحاء العراق.</p></div>
       </div>
     </div>
   </section>
@@ -410,22 +429,15 @@ footer{background:var(--navy);color:var(--mu);text-align:center;padding:0 0 28px
     </div>
   </section>
 
-  <div class="band" aria-hidden="true"><div class="row"><div class="trk"><span>تصميم</span><span>طباعة</span><span>هوية</span><span>إعلان</span><span>تصميم</span><span>طباعة</span><span>هوية</span><span>إعلان</span></div></div><div class="row r2"><div class="trk"><em>لوكو</em><em>بوسترات</em><em>سوشيال ميديا</em><em>بروشورات</em><em>كارت شخصي</em><em>قوائم حساب</em><em>توصيل لكل العراق</em><em>زين كاش وماستر كارد</em><em>لوكو</em><em>بوسترات</em><em>سوشيال ميديا</em><em>بروشورات</em><em>كارت شخصي</em><em>قوائم حساب</em><em>توصيل لكل العراق</em><em>زين كاش وماستر كارد</em></div></div></div>
-
-  <section id="quote">
+  <section>
     <div class="wrap">
-      <div class="kick rv">ابدأ الآن</div>
-      <h2 class="gl rv">اطلب عرض سعر</h2>
-      <div class="quote rv">
-        <label for="q-s">الخدمة</label>
-        <select id="q-s"><option>تصميم لوكو</option><option>تصميم بوسترات</option><option>تصميم سوشيال ميديا</option><option>طباعة بروشورات</option><option>طباعة كارت</option><option>طباعة قوائم الحساب</option><option>خدمة أخرى</option></select>
-        <label for="q-n">اسمك (اختياري)</label>
-        <input id="q-n" type="text" autocomplete="name">
-        <div class="row2"><div><label for="q-q">الكمية (اختياري)</label><input id="q-q" type="text" inputmode="numeric" placeholder="مثال: 500"></div><div><label for="q-t">موعد التسليم (اختياري)</label><input id="q-t" type="text" placeholder="مثال: خلال أسبوع"></div></div>
-        <label for="q-d">تفاصيل طلبك</label>
-        <textarea id="q-d" rows="4" placeholder="مثال: أريد 500 كارت شخصي بتصميم جديد"></textarea>
-        <p class="qerr" id="q-e" hidden>اكتب تفاصيل طلبك أولاً.</p>
-        <button type="button" class="btn" id="q-b">أرسل الطلب عبر واتساب</button>
+      <div class="kick rv">طريقة العمل</div>
+      <h2 class="gl rv">كيف نشتغل</h2>
+      <div class="steps">
+        <div class="step rv"><b>01</b><h3>أرسل فكرتك</h3><p>عبر واتساب أو نموذج عرض السعر، وصف لنا ما تحتاجه.</p></div>
+        <div class="step rv"><b>02</b><h3>نرسل السعر والمسودة</h3><p>نرد عليك بالسعر والموعد، ونرسل لك المسودة الأولى للتصميم.</p></div>
+        <div class="step rv"><b>03</b><h3>تعتمد التصميم</h3><p>تراجع المسودة وتكتب ملاحظاتك قبل الاعتماد النهائي.</p></div>
+        <div class="step rv"><b>04</b><h3>نسلّم شغلك</h3><p>نرسل لك الملفات الجاهزة، أو نطبع ونوصّل لك المطبوعات داخل كربلاء وإلى جميع أنحاء العراق.</p></div>
       </div>
     </div>
   </section>
@@ -441,6 +453,24 @@ footer{background:var(--navy);color:var(--mu);text-align:center;padding:0 0 28px
         <details><summary>هل التوصيل متوفر؟</summary><p>نوفّر خدمة التوصيل داخل كربلاء وإلى جميع أنحاء العراق، ونحدد معك الموعد والتفاصيل عند تأكيد الطلب.</p></details>
         <details><summary>كيف تتم عملية الدفع؟</summary><p>نتيح لك طرق دفع مرنة: زين كاش وماستر كارد، ونتفق معك على الأنسب بعد تأكيد السعر والتفاصيل.</p></details>
         <details><summary>هل أستطيع طلب تعديلات على التصميم؟</summary><p>نعم، التعديلات متوفرة. تصلك مسودة وتكتب لنا ملاحظاتك لنعدّل عليها قبل الاعتماد النهائي.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="wrap">
+      <div class="kick rv">ابدأ الآن</div>
+      <h2 class="gl rv">اطلب عرض سعر</h2>
+      <div class="quote rv">
+        <label for="q-s">الخدمة</label>
+        <select id="q-s"><option>تصميم لوكو</option><option>تصميم بوسترات</option><option>تصميم سوشيال ميديا</option><option>طباعة بروشورات</option><option>طباعة كارت</option><option>طباعة قوائم الحساب</option><option>خدمة أخرى</option></select>
+        <label for="q-n">اسمك (اختياري)</label>
+        <input id="q-n" type="text" autocomplete="name">
+        <div class="row2"><div><label for="q-q">الكمية (اختياري)</label><input id="q-q" type="text" inputmode="numeric" placeholder="مثال: 500"></div><div><label for="q-t">موعد التسليم (اختياري)</label><input id="q-t" type="text" placeholder="مثال: خلال أسبوع"></div></div>
+        <label for="q-d">تفاصيل طلبك</label>
+        <textarea id="q-d" rows="4" placeholder="مثال: أريد 500 كارت شخصي بتصميم جديد"></textarea>
+        <p class="qerr" id="q-e" hidden>اكتب تفاصيل طلبك أولاً.</p>
+        <button type="button" class="btn" id="q-b">أرسل الطلب عبر واتساب</button>
       </div>
     </div>
   </section>
@@ -567,7 +597,6 @@ document.addEventListener('mouseover',function(e){c.classList.toggle('big',!!e.t
 (function(){
 if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
 document.querySelectorAll('#services .svc,.feat,.price').forEach(function(t){t.addEventListener('mousemove',function(e){var b=t.getBoundingClientRect();t.style.setProperty('--mx',(e.clientX-b.left)+'px');t.style.setProperty('--my',(e.clientY-b.top)+'px')})});
-document.querySelectorAll('.btn').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.2).toFixed(1)+'px,'+((e.clientY-r.top-r.height/2)*.3).toFixed(1)+'px)'});b.addEventListener('mouseleave',function(){b.style.transform=''})});
 })();
 </script>
 <script>
@@ -580,7 +609,7 @@ var rvs=[].slice.call(document.querySelectorAll('.rv')),dk=document.getElementBy
 function up(){tk=false;var y=innerHeight*.45,cur=-1;
 secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<=y)cur=i});
 dl.forEach(function(a,i){a.classList.toggle('act',i===cur)});
-rvs.forEach(function(e){var r=e.getBoundingClientRect();e.classList.toggle('in',r.top<innerHeight*.9&&r.bottom>innerHeight*.08)});
+rvs.forEach(function(e){if(e.classList.contains('in'))return;var r=e.getBoundingClientRect();if(r.top<innerHeight*.92&&r.bottom>0){e.classList.add('in');setTimeout(function(){e.classList.add('done')},1500)}});
 if(rg){var m=H.scrollHeight-innerHeight;rg.style.strokeDashoffset=(1-(m>0?Math.min((window.scrollY||0)/m,1):0)).toFixed(3)}}
 addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(up)}},{passive:true});addEventListener('resize',up);up();
 var hr=document.querySelector('.hero'),au=document.querySelector('.aurora');
